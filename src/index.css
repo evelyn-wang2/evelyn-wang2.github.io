@@ -1,7 +1,10 @@
-:root {
-  --text: #6b6375;
+ :root {
+  /*--text: #14285b;
   --text-h: #08060d;
-  --bg: #fff;
+  */
+
+  background: #FDF8E2;
+  /*
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
   --accent: #aa3bff;
@@ -27,9 +30,9 @@
 
   @media (max-width: 1024px) {
     font-size: 16px;
-  }
+  }*/
 }
-
+/*
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;
@@ -49,11 +52,14 @@
     filter: invert(1) brightness(2);
   }
 }
-
+*/
 body {
+
   margin: 0;
 }
 
+
+/*
 #root {
   width: 1126px;
   max-width: 100%;
@@ -109,3 +115,4 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+*/
