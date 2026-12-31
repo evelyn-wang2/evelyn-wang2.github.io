@@ -7,6 +7,7 @@ import Home from '../pages/Home'
 import Projects from '../pages/Projects';
 import Experience from '../pages/Experience';
 import Interests from '../pages/Interests';
+import "../assets/home.png"
 
 //NavLink Style
 

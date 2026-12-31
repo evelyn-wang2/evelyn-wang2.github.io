@@ -1,3 +1,41 @@
-.trial h1 {
+.home {
+    padding: 2rem 2.5rem;
+}
+
+.home h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #051E39;
+    font-size: 80px;
+    margin: 0 0 1rem;
+}
+
+.home p {
     font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.home .image {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3rem;
+}
+
+.homePic {
+    width: 500px;
+    max-width: 40vw;
+    height: auto;
+    border-radius: 24px;
+    box-shadow: 28px 28px 0 #B4532A;
+    margin: 0 28px 28px 0;
+}
+
+.bio p {
+    flex: 1
+}
+
+.bio p + p{
+    margin-top: 1rem;
 }
