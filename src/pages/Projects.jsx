@@ -1,7 +1,7 @@
 const Projects = () => {
     return (
-            <h1>
-                Projects page
+         <h1>
+                projects page.
             </h1>
     );
 };

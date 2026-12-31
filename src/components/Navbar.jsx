@@ -6,7 +6,6 @@ import { HashRouter, Routes, Route, NavLink, Link} from 'react-router';
 import Home from '../pages/Home'
 import Projects from '../pages/Projects';
 import Experience from '../pages/Experience';
-import CV from '../pages/CV'
 import Interests from '../pages/Interests';
 
 //NavLink Style
@@ -38,16 +37,21 @@ const Navbar = () =>{
                 </li>
 
                 <li>
-                    <NavLink to = "/CV">
-                    CV
-                    </NavLink>
-                </li>
-
-                <li>
                     <NavLink to = "/Interests" >
                     Interests
                     </NavLink>
                 </li>
+
+                <li>
+                    <a
+                        href={`${import.meta.env.BASE_URL}cv.pdf`}
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        CV
+                    </a>
+                </li>
+
             </ul>
         </div>
     </nav>
@@ -56,7 +60,6 @@ const Navbar = () =>{
         <Route path="/" element={<Home />} />
         <Route path="/Projects" element = {<Projects/>}/>
         <Route path="/Experience" element = {<Experience/>}/>
-        <Route path = "/CV" element = {<CV/>}/>
         <Route path="/Interests" element = {<Interests/>}/>
     </Routes>
 </HashRouter>      

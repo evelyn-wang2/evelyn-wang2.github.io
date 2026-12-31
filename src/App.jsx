@@ -4,6 +4,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import Navbar from './components/Navbar.jsx'
+import Footer from './components/Footer.jsx'
 
 
 function App() {
@@ -12,8 +13,8 @@ function App() {
   return (
     <>
       <div>
-        <Navbar>
-        </Navbar>
+        <Navbar/>
+        <Footer/>
       </div>
     
     </>
